@@ -1,4 +1,5 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZHVCOUhHeFFIakEyU0JNUmprSFg2@102.37.156.224:443#https:%2F%2Ft.me%2FForceRunVPN-%F0%9F%87%BF%F0%9F%87%A6-Johannesburg-564ms-Microsoft%20Corporation
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYc3k4T3g0eU9WM3hMbHB4dGp6czNY@102.133.165.160:16233#https:%2F%2Ft.me%2FForceRunVPN-%F0%9F%87%BF%F0%9F%87%A6-Johannesburg-568ms-Microsoft%20Corporation
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOcWh2STNDZndicGNIQTFI@102.37.111.8:443#https:%2F%2Ft.me%2FForceRunVPN-%F0%9F%8F%81-600ms-Unknown
-vmess://eyJhZGQiOiAiMTYuMjguMjguMTUiLCAiYWlkIjogIjAiLCAiaWQiOiAiOGNlMThlYWItZmNjMC00NzU3LWI1NTItZGJkYTUwNDdlYTExIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi83Nzg4L2Fib3V0IiwgInBvcnQiOiAiNDQzIiwgInBzIjogIjRKYWRpLWI5ODBhYzI1Y2EiLCAic2N5IjogImF1dG8iLCAic25pIjogInphLWEtenp5LmdsbnlobGdjLmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiIiwgInYiOiAiMiJ9
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYc3k4T3g0eU9WM3hMbHB4dGp6czNY@102.133.165.160:16233#https:%2F%2Ft.me%2FForceRunVPN-%F0%9F%87%BF%F0%9F%87%A6-Johannesburg-481ms-Microsoft%20Corporation
+vmess://eyJhZGQiOiIxNi4yOC4yOC4xNSIsImFpZCI6IjAiLCJpZCI6IjhjZTE4ZWFiLWZjYzAtNDc1Ny1iNTUyLWRiZGE1MDQ3ZWExMSIsIm5ldCI6IndzIiwicGF0aCI6Ii83Nzg4L2Fib3V0IiwicG9ydCI6IjQ0MyIsInBzIjoiaHR0cHM6Ly90Lm1lL0ZvcmNlUnVuVlBOLfCfh7/wn4emLUNhcGVUb3duLTk0Nm1zLUFtYXpvbi5jb20iLCJzY3kiOiJhdXRvIiwic25pIjoiemEtYS16enkuZ2xueWhsZ2MuY29tIiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIn0=
+vless://a1de0630-5786-48a0-84f6-dc6f2de10d6d@139.84.242.103:443?encryption=none&security=tls&sni=vlso5.1d.mom&fp=chrome&type=ws&host=vlso5.1d.mom&path=%2F#4Nika-83c526f75f
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZHVCOUhHeFFIakEyU0JNUmprSFg2@102.37.156.224:443#https:%2F%2Ft.me%2FForceRunVPN-%F0%9F%87%BF%F0%9F%87%A6-Johannesburg-466ms-Microsoft%20Corporation
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTOUVpTFIwemRpeVJKWVR6@102.133.225.98:443#4Jadi-ae5f3553b8
