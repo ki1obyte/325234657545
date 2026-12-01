@@ -1,0 +1,2 @@
+vless://cc7e05d4-33de-4fc5-862b-391484e5ae28@45.15.179.54:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=8e6bb6t.lt4.h1clayd.click&fp=firefox&pbk=fHff09fvQeBpw3zczO4b0vWU2MH26Da9LUb4qhVEPho&sid=9c145a27121cb35b#4Nika-6b52c3d980
+vless://cc7e05d4-33de-4fc5-862b-391484e5ae28@8e6bb6t.lt4.h1clayd.click:443?flow=xtls-rprx-vision&fp=chrome&host=8e6bb6t.lt4.h1clayd.click&path=%2F&pbk=fHff09fvQeBpw3zczO4b0vWU2MH26Da9LUb4qhVEPho&security=reality&sid=9c145a27121cb35b&sni=8e6bb6t.lt4.h1clayd.click&type=tcp#4FreeIran-5a19f00eae
