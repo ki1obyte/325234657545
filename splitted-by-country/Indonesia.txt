@@ -1,3 +1,0 @@
-vless://c3d91e48-6d7c-406d-aea3-b99c575dcd80@id1vpn.jagoanip.my.id:443?&security=tls&fp=chrome&sni=id1vpn.jagoanip.my.id&type=ws&headerType=none&host=id1vpn.jagoanip.my.id&path=%2Fvless#4Sarina-4587d694a4
-vless://3b01a777-55e7-49f6-8637-d94ee69607c6@kozel.cc.cd:443?&security=tls&fp=chrome&sni=kozel.cc.cd&type=ws&headerType=none&host=kozel.cc.cd&path=%2F118.151.222.66%3D17317#4Mohsen-b7fb188db9
-vless://c3d91e48-6d7c-406d-aea3-b99c575dcd80@110.232.84.214:443?security=tls&type=ws&path=%2Fvless&host=id1vpn.jagoanip.my.id&sni=id1vpn.jagoanip.my.id&fp=chrome#4Jadi-755c165764
