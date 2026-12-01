@@ -1,0 +1,1 @@
+vless://bc674dd1-a012-4e15-b0aa-08dc09999837@138.124.98.244:8446?fp=firefox&security=tls&serviceName=arma2ra-grpc&sni=arma2ra.ru&type=grpc#4Mohsen-24a3debb5d
