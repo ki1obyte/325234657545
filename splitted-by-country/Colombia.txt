@@ -1,1 +1,2 @@
-ss://YWVzLTI1Ni1nY206UENubkg2U1FTbmZvUzI3@149.104.107.41:8090#https:%2F%2Ft.me%2FForceRunVPN-%F0%9F%87%A8%F0%9F%87%B4-Bogot%C3%A1-243ms-Bedge%20CO%20Limited
+ss://YWVzLTI1Ni1nY206UENubkg2U1FTbmZvUzI3@149.104.107.41:8090#https:%2F%2Ft.me%2FForceRunVPN-%F0%9F%87%A8%F0%9F%87%B4-Bogot%C3%A1-135ms-Bedge%20CO%20Limited
+vless://50414e45-4c5f-5a45-5553-3491f38fc8f6@rezblheru5ds.8cznx9eeukls.workers.dev:443?host=rezblheru5ds.8cznx9eeukls.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F3491f38fc8f6%2Floc-0fp%3Dunsafe&security=tls&sni=rezblheru5ds.8cznx9eeukls.workers.dev&type=ws#4Mohsen-4411f2b9d2
