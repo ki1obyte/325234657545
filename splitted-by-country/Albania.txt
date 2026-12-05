@@ -1,1 +1,1 @@
-vless://ab92c3c2-8ffa-4818-a54b-d901b00e348b@sklad-zapchastey.autorazbor.org:443?security=reality&encryption=none&pbk=XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=sklad-zapchastey.autorazbor.org&sid=6ba85179#4Nika-704904df45
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowU3hMWEZ0b21ZOXlwTzRvOHJyTldFcE5TWkVGenNNbmZoQkVUVWQzb093PQ@130.49.189.158:43558#4Mohsen-7a530fc1a0
