@@ -1,3 +1,2 @@
-vless://fa45096d-bed0-ad80-c773-23c30000001b@172.67.209.13:443?security=tls&type=ws&path=%2Fsync&host=xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev&sni=xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev&fp=chrome#4Mohsen-1250acb3ec
-vless://fa45096d-bed0-ad80-c773-23c300000003@172.67.134.136:443?security=tls&type=ws&path=%2F&host=xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev&sni=xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev&fp=chrome#4Kian-5942cd2e53
-vless://71fc1517-a797-459d-9b01-ab495dbe17e6@m6ct.mediastok.shop:2413?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=m6ct.mediastok.shop&pbk=eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4&sid=85a933120af08de3&fp=firefox#4Jadi-6f3e135d3f
+vless://fa45096d-bed0-ad80-c773-23c30000001b@172.67.209.13:443?&security=tls&sni=xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev&type=ws&headerType=none&host=xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev&path=%2Fsync#4Mohsen-46b119db7d
+vless://fa45096d-bed0-ad80-c773-23c300000003@172.67.134.136:443?&security=tls&sni=xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev&type=ws&headerType=none&host=xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev&path=%2F#4FreeIran-d9ee6db40a
