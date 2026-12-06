@@ -1,3 +1,2 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpieGF0RnYwV1ZXNTlIZ0RuWjJpSkdNSGRYYXd6VC1GSA@107.181.155.208:2089#4FreeIran-aa35a7ba63
-vless://85efb161-05b3-4329-a061-4a9acf11cd0c@62.60.233.117:443?security=reality&type=tcp&sni=mctr.67resserv67.info&fp=firefox&flow=xtls-rprx-vision&sid=7a783e55a35f6335&pbk=rbabRYUJcimjaFOVs_pJjg4e1iD4q6BcN996YKx6PCM#4Kian-0aa89e6a2d
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUMTk5TUNub2daQktpMFFKZGNTZ1Vub0wzVTl3bDd0MQ@tr.subscriptionservice.ir:2089#4Nika-5ad648035f
+vless://b56a7590-d6fc-461f-8bbf-bbaa02e33747@tajomk.co.uk:2083?security=reality&pbk=5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU&fp=chrome&flow=xtls-rprx-vision&sni=tajomk.co.uk&sid=8f1672adae6b9a11#4Sarina-3b1b1c988e
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpieGF0RnYwV1ZXNTlIZ0RuWjJpSkdNSGRYYXd6VC1GSA@tr.subscriptionservice.ir:2089#https:%2F%2Ft.me%2FForceRunVPN-%F0%9F%87%B9%F0%9F%87%B7-Istanbul-1416ms-YottaSrc
