@@ -1,2 +1,4 @@
-vless://b56a7590-d6fc-461f-8bbf-bbaa02e33747@tajomk.co.uk:2083?security=reality&pbk=5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU&fp=chrome&flow=xtls-rprx-vision&sni=tajomk.co.uk&sid=8f1672adae6b9a11#4Sarina-3b1b1c988e
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpieGF0RnYwV1ZXNTlIZ0RuWjJpSkdNSGRYYXd6VC1GSA@tr.subscriptionservice.ir:2089#https:%2F%2Ft.me%2FForceRunVPN-%F0%9F%87%B9%F0%9F%87%B7-Istanbul-1416ms-YottaSrc
+vless://b56a7590-d6fc-461f-8bbf-bbaa02e33747@tajomk.co.uk:2083?encryption=none&flow=xtls-rprx-vision&security=reality&sni=tajomk.co.uk&fp=chrome&pbk=5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU&sid=8f1672adae6b9a11&type=tcp&headerType=none#4Mohsen-3545ee8f76
+vless://fe77a8e5-93bc-4465-8352-97c5d0631244@38.17.65.244:443?flow=xtls-rprx-vision&security=reality&sni=ultratr.scalenot.com&fp=firefox&pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&sid=48900d5e744ad448#4Mohsen-f6c81e63d6
+vless://fe77a8e5-93bc-4465-8352-97c5d0631244@ultratr.scalenot.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=ultratr.scalenot.com&pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&sid=48900d5e744ad448&spx=%2F#4FreeIran-b5a51f5254
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKVTJxMTZWYnplUHNkYXNaRWJQWFdU@194.87.41.228:443#https:%2F%2Ft.me%2FForceRunVPN-%F0%9F%87%B9%F0%9F%87%B7-Istanbul-556ms-Baxet%20Group%20Inc.
