@@ -1,1 +1,0 @@
-vless://6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35@103.246.219.152:443?flow=xtls-rprx-vision&fp=chrome&pbk=QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg&security=reality&sid=5524f861c3b5d537&sni=www.apple.com&type=tcp#4FreeIran-18125c46e2
