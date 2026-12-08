@@ -1,0 +1,2 @@
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@store-s73x.sagereef.org:443?type=grpc&security=tls&sni=store-s73x.sagereef.org&fp=firefox&alpn=h2&serviceName=mobile.api.Event#4Nika-7bfb3b51f7
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.39:443?encryption=none&type=grpc&security=tls&sni=store-s73x.sagereef.org&fp=firefox&alpn=h2&serviceName=mobile.api.Event#4Sarina-b200caba16
