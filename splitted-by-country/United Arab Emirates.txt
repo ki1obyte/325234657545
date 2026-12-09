@@ -1,1 +1,0 @@
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@static.plumstatic.com:443?fp=chrome&path=%2Fws&security=tls&sni=static.plumstatic.com&type=ws#4Mohsen-8aef7fb342
