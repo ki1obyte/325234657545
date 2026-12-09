@@ -1,0 +1,1 @@
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?fp=firefox&security=tls&serviceName=mobile.api.Event&sni=feeds-k8uw.sagereef.org&type=grpc#4Kian-52d4216a25
