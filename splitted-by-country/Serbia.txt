@@ -1,6 +1,4 @@
-vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@news.cityguide.site:443?alpn=http%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=news.cityguide.site&type=tcp#4FreeIran-098f9c82ac
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@static-7wpa.sagereef.org:443?alpn=h2&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=static-7wpa.sagereef.org&type=grpc#4Nika-c1051d9564
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.39:443?alpn=h2&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=store-s73x.sagereef.org&type=grpc#4Jadi-cf2799b774
-vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@187.55.172.172:443?security=tls&sni=news.cityguide.site&alpn=http%2F1.1&fp=firefox&flow=xtls-rprx-vision#4Kian-6da9cfec1e
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?alpn=h2&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=static-7wpa.sagereef.org&type=grpc#4FreeIran-15033f00ca
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@store-s73x.sagereef.org:443?alpn=h2&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=store-s73x.sagereef.org&type=grpc#4Jadi-b2e8a981d9
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.39:443?encryption=none&type=grpc&security=tls&sni=store-s73x.sagereef.org&fp=firefox&alpn=h2&serviceName=mobile.api.Event#4Sarina-b200caba16
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?alpn=h2&encryption=none&fp=chrome&security=tls&serviceName=mobile.api.Event&sni=static-7wpa.sagereef.org&type=grpc#4Mohsen-329247c501
