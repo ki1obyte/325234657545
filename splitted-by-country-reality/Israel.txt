@@ -1,1 +1,3 @@
-vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.12.18:8443?flow=xtls-rprx-vision&fp=firefox&pbk=6KaiI5it7aCo_e2Be495vchptwRKXsRy9FnNr8uRlAg&security=reality&sid=583da7ff2ec7efa9&sni=betmenvpn.store&type=raw#4FreeIran-1b9c7f1408
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@155.212.145.107:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=MuM-561LS982i10yHWrEFgsKZiackG-saxV_6VKYRgA&sid=4623bc9c878dcd5b&sni=il.chick-chirik.com&encryption=none&type=tcp#4Nika-fe0a32bff1
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@185.147.26.190:31571?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=MuM-561LS982i10yHWrEFgsKZiackG-saxV_6VKYRgA&sid=4623bc9c878dcd5b&sni=il.chick-chirik.com#4Jadi-87fcb919ea
+vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.12.18:8443?flow=xtls-rprx-vision&fp=chrome&pbk=6KaiI5it7aCo_e2Be495vchptwRKXsRy9FnNr8uRlAg&security=reality&sid=583da7ff2ec7efa9&sni=betmenvpn.store&type=tcp#4Jadi-93c6fc0336
