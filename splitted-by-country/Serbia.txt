@@ -1,4 +1,0 @@
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@store-s73x.sagereef.org:443?alpn=h2&security=tls&serviceName=mobile.api.Event&sni=store-s73x.sagereef.org&type=grpc#4Kian-bd3ecb5449
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.39:443?alpn=h2&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=store-s73x.sagereef.org&type=grpc#4Jadi-cf2799b774
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@static-7wpa.sagereef.org:443?alpn=h2&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=static-7wpa.sagereef.org&type=grpc#4Nika-c1051d9564
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?alpn=h2&encryption=none&fp=chrome&security=tls&serviceName=mobile.api.Event&sni=static-7wpa.sagereef.org&type=grpc#4Mohsen-329247c501
