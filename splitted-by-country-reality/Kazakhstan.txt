@@ -1,4 +1,2 @@
-vless://9f8eb995-e392-41e8-94c4-ba8d84c96030@185.224.210.89:443?encryption=none&type=tcp&security=reality&sni=google.com&pbk=UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg&sid=31&fp=chrome#4Sarina-55f8273ea4
-vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@155.212.145.107:28565?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=93924LbE6cwVVF6kCIT1Z0hoKmWJu_0RmnKzQsTz_SM&sid=f9f1d5f7fa9ce307&sni=kz.chick-team.ru#4Jadi-e2c24821e1
-vless://2ef5cb1f-1de0-4ac6-b210-c38e1259991c@155.212.142.109:2082?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=3471N4I9pr6ytD_1MZRUDQ9M7j-41t38pQtdJRRinVg&fp=firefox&type=tcp&sni=kz2.corgi-community.com&sid=0a31895d4eca73e4#4Sarina-1d23126ad4
 vless://991a2857-4944-42d7-b5da-cd62e102efee@176.12.79.55:443?flow=xtls-rprx-vision&security=reality&sni=kz2.s812331.shop&fp=firefox&pbk=cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As&sid=a42edba9fd083572&encryption=none&type=tcp#4Mohsen-6a426601a5
+vless://2af842e7-67c2-4a83-bf5a-b15562c2432e@mediakz-1cdn.cdcult.ru:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=mediakz-1cdn.cdcult.ru&pbk=7CXK1PD8zAqU4jAD2hn4CyaLWQOutA76_WR3tdwQQno&fp=firefox&type=tcp#4Kian-9b9a033a84
