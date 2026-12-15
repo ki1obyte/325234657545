@@ -1,0 +1,1 @@
+vless://09fafe72-2938-43ce-b701-55846302adb5@185.246.65.167:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.wildberries.ru&fp=firefox&pbk=SxW5l7ZXvJlf4twmjKzrYD2nzZfZtuHeyCjTD8dgI2s&sid=dd984a7811f174d1#4Nika-899d6ad57c
