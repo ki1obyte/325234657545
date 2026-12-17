@@ -1,1 +1,2 @@
-vless://e777327e-b885-4aba-9a4f-e0d0fc0986fb@f776ae32.al4.hopnode.icu:443?fp=chrome&pbk=Py-w6Mv3rwwqYnpFKkK76dKCM_3v_fZQhSF5zmRnJik&security=reality&sid=dc05dd1014774457&sni=f776ae32.al4.hopnode.icu&type=tcp#4Mohsen-25bbc0a5ff
+vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@130.49.189.27:443?encryption=none&type=grpc&security=reality&serviceName=grpc&sni=dji.com&fp=firefox&pbk=Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0&sid=09487e55&spx=%2F#4Nika-5a404debc2
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowU3hMWEZ0b21ZOXlwTzRvOHJyTldFcE5TWkVGenNNbmZoQkVUVWQzb093PQ==@130.49.189.158:43558#https:%2F%2Ft.me%2FForceRunVPN-%F0%9F%87%A6%F0%9F%87%B1-Tirana-427ms-Global%20Connectivity%20Solutions%20LLP
