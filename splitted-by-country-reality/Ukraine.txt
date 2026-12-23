@@ -1,2 +1,0 @@
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.94.237.16:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#4Jadi-7e54653d37
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.94.237.7:52014/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=random&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#4FreeIran-a9d7c52828
