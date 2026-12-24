@@ -1,1 +1,0 @@
-vless://0c89122e-8757-4e76-bae2-c3b47d581b53@187.54.9.239:443?flow=xtls-rprx-vision&security=reality&sni=ro.static-s3.org&fp=firefox&pbk=b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg&sid=1fc0086b06f0c819#4Nika-8f2c29012c
