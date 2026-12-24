@@ -1,10 +1,2 @@
-vless://5cc814de-2bbb-4409-ad8c-ee841ca7bad1@84.22.150.39:7443?security=tls&type=ws&path=%2F%40Marisa_kristi&host=sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev&sni=sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev&fp=chrome&encryption=none#4Kian-c4f64bf05f
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.131.30:5555#4Mohsen-f98b6739fd
-vless://3011e40c-228f-4f2e-9dbf-5b256887e071@45.77.241.190:8441?fp=firefox&host=jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev&path=%2F%40Marisa_kristi&security=tls&sni=jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev&type=ws#4Jadi-11ff61ffdb
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.205:5555#4Jadi-1892306128
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.0.87:443?fp=android&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#4Jadi-2a21cc27e5
-vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@167.179.77.74:443?type=ws&path=%2Fgo.php%2Fproducts&host=v1n3.11676767.xyz&security=tls&sni=v1n3.11676767.xyz#4Mohsen-1f6802b196
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.54.15:5555#4Kian-f44dd31e23
-vmess://eyJhZGQiOiAiODIuNDcuMTQ4LjgiLCAiYWlkIjogIjAiLCAiYWxwbiI6IG51bGwsICJmcCI6IG51bGwsICJob3N0IjogInhtZmhscHkuY29tIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJuYW1lIjogIkpQIFx1ZDgzY1x1ZGRlZlx1ZDgzY1x1ZGRmNSB8IEBSYXlkaWthbHggfCA0MzIzRkQiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicG9ydCI6IDEyNzAsICJwcyI6ICI0SmFkaS0xMjk5MTMyMzU4IiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiBudWxsLCAidiI6IG51bGx9
-vless://395bab7e-302a-42b4-bac7-8acb7d36fdf3@57.129.130.10:52014?fp=edge&host=woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev&path=%2F%40Marisa_kristi&security=tls&sni=woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev&type=ws#4Nika-88ea33e752
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.148.7:52014?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Nika-76180ea917
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.9.21:5555#4Mohsen-702262d94c
+vless://8344360f-0349-4784-a19f-33fd92e89389@104.16.183.101:443?encryption=none&host=sync.2ml.bid&insecure=0&mode=gun&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc&fp=edge#4Mohsen-ad06ace348
