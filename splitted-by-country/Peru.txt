@@ -1,1 +1,2 @@
-vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@wz8j2304e.szf-797q4z0thq1j-node.552213.xyz:34105?flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&security=reality&sid=c6c33208&sni=makona.is&type=tcp#4Jadi-adae33a9a4
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.13.7:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#4Mohsen-1c1aa2b37e
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.47.13.18:19999#4Sarina-84bf324c87
