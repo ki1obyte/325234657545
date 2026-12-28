@@ -1,1 +1,2 @@
-vless://b538377e-c372-414d-bd02-becfed21852f@162.159.249.219:443?fp=chrome&host=shazam.wbciran.com&path=%2Ftrn7TJz&security=tls&sni=shazam.wbciran.com&type=ws#4Kian-1aad772eaf
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@168.222.66.9:19999#4FreeIran-01ce1cd4bc
+vless://1bfd5099-9a9b-4bdf-8246-768c539c7cc1@turk.gramstar.online:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&headerType=none&pbk=j9DHD5-d7LZNY3QE-FY9vDHmvPHVwJnrhPDJGxgfI34&security=reality&sid=356e1f17650145d8&sni=turk.gramstar.online&type=tcp#4Jadi-0f5243c145
