@@ -1,1 +1,0 @@
-vless://44d5a68b-3d8c-4a64-9429-aea3a66adc22@ru4.fghy27.top:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&headerType=none&pbk=RsQUf6qNqpqXxRC_7UQOv-asm6YNbdTmeeXV0jedahE&security=reality&sid=bda91e052efe830f&sni=ru4.fghy27.top&spx=/&type=tcp#4FreeIran-f2aa41d28f
