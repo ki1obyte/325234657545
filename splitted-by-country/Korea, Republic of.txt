@@ -1,2 +1,2 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@141.164.34.105:19999#4Sarina-cf76df6c0d
-vless://7e2f2c84-98dc-46a5-a641-83bd90625bd2@89.19.49.175:443?encryption=none&type=tcp&security=reality&headerType=none&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&sni=www.ubuntu.com&fp=chrome&pbk=LXK0Tpr1hvjmn46-5LmXg3S_vcpmAZPmoi19jQK_7DE&sid=f0b83ca39040cf62&flow=xtls-rprx-vision#4FreeIran-5a93b4669e
+ss://YWVzLTI1Ni1nY206cFlaMFp6RnZpQXNnNFlxMmFSdU4=@158.247.216.148:50066#https:%2F%2Ft.me%2FForceRunVPN-%F0%9F%87%B0%F0%9F%87%B7-Seoul-639ms-The%20Constant%20Company%20LLC
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@141.164.34.105:19999#https:%2F%2Ft.me%2FForceRunVPN-%F0%9F%87%B0%F0%9F%87%B7-Seoul-639ms-KOR%20VULTR
