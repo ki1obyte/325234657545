@@ -1,2 +1,0 @@
-vless://9983627b-bb13-483d-b789-05024496a239@104.16.115.81:8443?alpn=h2&encryption=none&host=tjc.ensf.top&path=%2Fapi%2Fv1%2Ftjc_payment_intent&security=tls&sni=tjc.ensf.top&type=ws#4Mohsen-34db7b0d2a
-vless://9983627b-bb13-483d-b789-05024496a239@104.17.16.73:8443?alpn=h2&encryption=none&host=tjc.ensf.top&path=%2Fapi%2Fv1%2Ftjc_payment_intent&security=tls&sni=tjc.ensf.top&type=ws#4Kian-510e3d70ab
