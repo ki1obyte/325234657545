@@ -1,1 +1,1 @@
-Total working proxies: 1081
+Total working proxies: 862
