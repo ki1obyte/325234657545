@@ -1,1 +1,2 @@
-vless://e9c74198-8649-48c3-af41-6b9463d2f8c9@85.90.196.146:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI&security=reality&sid=01312a10bde874ca&sni=www.ubuntu.com&type=tcp#4FreeIran-7cc28f82d5
+vless://06285b43-b428-4512-9e49-715154406d4a@194.242.46.101:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=O9yxLy77NJhH6PTE3WpGepSfyHFrZ2lodsQ4hgJ6mWE&security=reality&sid=15a718e184b318cd&sni=buchacloud.msemse.ru&type=tcp#4Mohsen-80ac7e29f7
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.111.130.7:52014?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#4Sarina-a25d38b4c4
